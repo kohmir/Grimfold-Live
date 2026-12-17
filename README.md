@@ -12,6 +12,6 @@ Open in a recent browser with WebGL 2 support. On iPhone Safari, landscape is re
 
 In **Settings → Pages**, choose **Deploy from a branch**, **main**, **/ (root)**, then Save. `.nojekyll` ensures the exported files are served directly.
 
-This is a manual build snapshot from `kohmir/Linear` branch **grid-defense** at commit `59341f339d9022a399b248d7059c4921473c522d` (M6: tools, balance doc, captures for the final layout, README). Import, all 84 tests (700 checks), startup, a wave-1 playthrough in Chrome, and Web release export passed with Godot 4.7.2. The Web export preset and ETC2/ASTC texture import were enabled locally for this export only; they are not in the source branch yet.
+This is a manual build snapshot from `kohmir/Linear` branch **grid-defense** at commit `a39282ade721b0639632cb1a67f3871519deb4a8` (all 45 heroes in the slot pool, Pine & Brass HUD restyle). Import, all tests, Web release export, and startup plus a new run in headless Chrome passed with Godot 4.7.2. The Web export preset and ETC2/ASTC texture import were enabled locally for this export only; they are not in the source branch yet.
 
 Future source changes require a new export and upload here.

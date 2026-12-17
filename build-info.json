@@ -1,6 +1,6 @@
 {
   "source_repo": "kohmir/Linear",
-  "source_commit": "59341f339d9022a399b248d7059c4921473c522d",
+  "source_commit": "a39282ade721b0639632cb1a67f3871519deb4a8",
   "source_branch": "grid-defense",
   "godot": "4.7.2.stable",
   "threads": false,
